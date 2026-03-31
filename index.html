@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - LuxeCart Platform</title>
+    <meta name="description" content="Welcome to LuxeCart. The best place for all your e-commerce needs.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="header-container"></div>
+    <main>
+        <!-- Image Slider -->
+        <section class="slider-container" id="home-slider">
+            <div class="slider">
+                <div class="slide active">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200&h=400&fit=crop" alt="Premium Collection">
+                </div>
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=1200&h=400&fit=crop" alt="Exclusive Offers">
+                </div>
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=1200&h=400&fit=crop" alt="New Arrivals">
+                </div>
+            </div>
+            <button class="slider-btn prev-btn" aria-label="Previous Slide"><i class="fas fa-chevron-left"></i></button>
+            <button class="slider-btn next-btn" aria-label="Next Slide"><i class="fas fa-chevron-right"></i></button>
+        </section>
+
+        <!-- Best Seller Category Section -->
+        <section class="home-section">
+            <h2>Best Seller Products</h2>
+            <div id="home-bestseller-grid" class="product-grid"></div>
+        </section>
+
+        <!-- Product Reviews -->
+        <section class="home-section" style="background:var(--light-gray); border-radius:12px; margin-bottom: 3rem;">
+            <h2>Customer Reviews</h2>
+            <div id="home-reviews" class="product-grid"></div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter-section">
+            <h2>Subscribe to our Newsletter</h2>
+            <form id="newsletter-form">
+                <input type="email" id="newsletter-email" placeholder="Enter your email address" required aria-label="Email Address">
+                <button type="submit">Subscribe</button>
+            </form>
+            <p id="newsletter-msg" class="newsletter-msg"></p>
+        </section>
+    </main>
+    <div id="footer-container"></div>
+    <script src="script.js"></script>
+</body>
+</html>
